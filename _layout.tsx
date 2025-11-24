@@ -9,6 +9,7 @@ export default function RootLayout() {
       <Stack.Screen name="index" />
       <Stack.Screen name="registro-estado" />
       <Stack.Screen name="estadisticas" />
+      <Stack.Screen name="ReconocimientoFacial" /> {/* <-- agregado */}
     </Stack>
   );
 }
